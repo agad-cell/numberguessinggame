@@ -1,14 +1,25 @@
-import random
+# import random
+
+
 
 def wholeGame():
-    secretNumber = random.randint(1,100)
+    secretNumber = 10
     attempt = 0
-    maxAttempt = 5
-
+    level = input('''Choose the game level
+     Easy
+     Medium
+     Difficult ''').lower()
+    if level =="easy":
+             maxAttempt=5
+    elif level=="medium":
+             maxAttempt=10
+    elif level=="difficult":
+             maxAttempt=15
     while True:
       guess = eval(input("Guess the secret number between 1 and 100 "))
 
       attempt+=1
+    
       if attempt == maxAttempt:
         print("Game over no more free attempts")
         break
