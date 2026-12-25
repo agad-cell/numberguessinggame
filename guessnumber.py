@@ -1,10 +1,12 @@
+import random
+
 def wholeGame():
-    secretNumber = 10 
+    secretNumber = random.randint(1,100)
     attempt = 0
     maxAttempt = 5
 
     while True:
-      guess = eval(input("Guess the secret number "))
+      guess = eval(input("Guess the secret number between 1 and 100 "))
 
       attempt+=1
       if attempt == maxAttempt:
@@ -17,8 +19,15 @@ def wholeGame():
       elif guess==secretNumber:
             print("You Guess it in", attempt, "attempt")
             break
-        
+wholeGame() 
  
    
-
-print("Wanna play the game again, YES or NO")
+def checking():
+    answer = input("Wanna play the game again, YES or NO ")
+    if answer=="YES":
+     wholeGame()
+    elif answer=="NO":
+     print("sad 😔")
+    else:
+     print("WRONG ANSWER")
+checking()
