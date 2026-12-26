@@ -4,13 +4,20 @@ It is a number guessing game. There is a secret number that u have to guess you 
 # How it was build 
 I watched several tutorials to build this.
 
-# Tech Stacks
+# Language 
 **1. Python**
 
 # How to run this
-
+1. Open any terminal, power shell, cmd and run these commands 
+2. **Install the package**
+py -m pip install --index-url https://test.pypi.org/simple/ --no-deps rehan-number-guess
+3. **Run**
+NUMBERGUESSINGGAME
 
 # DEMO
+<img width="350" height="465" alt="image" src="https://github.com/user-attachments/assets/4a5a2430-f58b-4a7e-a147-dbad034741be" />
+<img width="409" height="383" alt="Screenshot 2026-12-26 122854" src="https://github.com/user-attachments/assets/46258b76-a34e-4737-a321-9a92b1761fa8" />
+
 
 ~~AI USAGE~~
 AI was used to help identify errors in some parts of the project and assist with packaging the python project packaging took a bit of time because this was my first time packaging a python project.
