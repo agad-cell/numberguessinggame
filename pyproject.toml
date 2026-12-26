@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "number-guessing-game"
+version = "0.1.0"
+description = "It is game where there is a secret andnu have to guess it if u guessed it right u get 10 points and if u guessed it wrong u will lose 10 point"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    # add any other dependencies here if needed.
+]
+
+[project.scripts]
+NUMBERGUESSINGGAME = "NUMBERGUESSINGGAME.cli:main"
