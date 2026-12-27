@@ -7,7 +7,16 @@ I watched several tutorials to build this.
 # Language 
 **1. Python**
 
+
+
 # How to run this
+There are two ways to run Number Guessing Game:
+## 1: Download the .exe file
+1. Go to the [https://github.com/agad-cell/numberguessinggame/releases/tag/v1.0] page.
+2. Download the .exe file from the latest release.
+3. Open the downloaded .exe file.
+4. The game will launch in your terminal.
+  ## Run Using Python
 1. Open any terminal, power shell, cmd and run these commands 
 2. **Install the package**
 py -m pip install --index-url https://test.pypi.org/simple/ --no-deps rehan-number-guess
