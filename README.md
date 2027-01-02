@@ -4,6 +4,12 @@ It is a number guessing game. There is a secret number that u have to guess you 
 # How it was build 
 I watched several tutorials to build this.
 
+# How to play this 
+ It asks you to choose the difficulty you have to choose 1 level like easy medium or difficult don't type like 1 or 2 or 3
+  <img width="639" height="222" alt="image" src="https://github.com/user-attachments/assets/8926c7f0-d375-4630-a518-1d06aad6e316" />
+then it shows scores for that level and than asks u to guess the secret number you guess the number than it gives u a hint and shows ur remaining scores and it keeps repeating until u r out of attempts and than game ends and asks whether u wanna play again or not and if u choose yes it plays if not it quites 
+
+
 # Language 
 **1. Python**
 
